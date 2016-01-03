@@ -1,5 +1,3 @@
-# Getting Started
-
 On this guide you can learn how to add **Karyo.JS** to your web application.
 
 To integrate the tool on your web application, first you must download it from the [releases page](https://github.com/jmjuanes/karyojs/releases) or clone the repository. We recommend the first option if you want to download the latest stable release.

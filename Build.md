@@ -1,5 +1,3 @@
-# Build
-
 By default, each version of **Karyo.JS** comes with a `build` folder, where you can find the compiled scripts, images and styles ready to integrate the tool to your web application. Therefore, you can build your own version of the tool following the steps described here.
 
 ### Requisites
